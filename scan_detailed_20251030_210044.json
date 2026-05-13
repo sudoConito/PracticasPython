@@ -1,0 +1,83 @@
+[
+  {
+    "ip": "192.168.18.1",
+    "hostnames": [],
+    "mac": "EC:A1:D1:60:BC:26",
+    "vendor": "Huawei Technologies",
+    "os": [],
+    "ports": [],
+    "scripts": {}
+  },
+  {
+    "ip": "192.168.18.62",
+    "hostnames": [],
+    "mac": "0C:B9:83:7F:33:80",
+    "vendor": "Honor Device",
+    "os": [],
+    "ports": [],
+    "scripts": {}
+  },
+  {
+    "ip": "192.168.18.70",
+    "hostnames": [],
+    "mac": "EE:1C:8B:F4:9B:8C",
+    "vendor": "Unknown",
+    "os": [],
+    "ports": [],
+    "scripts": {}
+  },
+  {
+    "ip": "192.168.18.152",
+    "hostnames": [],
+    "mac": "88:C2:27:C9:50:9D",
+    "vendor": "Huawei Technologies",
+    "os": [],
+    "ports": [],
+    "scripts": {}
+  },
+  {
+    "ip": "192.168.18.179",
+    "hostnames": [],
+    "mac": "42:37:DB:B2:21:20",
+    "vendor": "Unknown",
+    "os": [],
+    "ports": [],
+    "scripts": {}
+  },
+  {
+    "ip": "192.168.18.243",
+    "hostnames": [],
+    "mac": "12:69:F2:E9:9C:79",
+    "vendor": "Unknown",
+    "os": [],
+    "ports": [],
+    "scripts": {}
+  },
+  {
+    "ip": "192.168.18.246",
+    "hostnames": [],
+    "mac": "CE:CC:3C:C6:E4:31",
+    "vendor": "Unknown",
+    "os": [],
+    "ports": [],
+    "scripts": {}
+  },
+  {
+    "ip": "192.168.18.254",
+    "hostnames": [],
+    "mac": "FE:36:3A:38:49:88",
+    "vendor": "Unknown",
+    "os": [],
+    "ports": [],
+    "scripts": {}
+  },
+  {
+    "ip": "192.168.18.205",
+    "hostnames": [],
+    "mac": null,
+    "vendor": null,
+    "os": [],
+    "ports": [],
+    "scripts": {}
+  }
+]
